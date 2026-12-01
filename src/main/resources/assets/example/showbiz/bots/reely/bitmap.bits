@@ -1,34 +1,41 @@
 # This file defines which things should move based off the bits
-# "head_left" here is just a named bit, you can use actual bits via "105td" for instance.
+
 # Also, lines starting with '#' are ignored. Feel free to delete these!
+# These are just some comments to explain different parts of the format
 
 # Read the documentation on the bits format: https://github.com/FlooferLand/showbiz/wiki/Bitmap-format
 
 set rae mitzi
 set faz chica
 
-rae head_left {
-    flow 0.5
+rae 178 {
+    flow speed in:1.0 out:1.0
+    flow accel in:1.0 out:1.0
     rotate "head" y:-10
 }
-rae head_right {
-    flow 0.5
+rae 179 {
+    flow speed in:1.0 out:1.0
+    flow accel in:1.0 out:1.0
     rotate "head" y:10
 }
-rae head_up {
-    flow 0.5
+rae 180 {
+    flow speed in:1.0 out:1.0
+    flow accel in:1.0 out:1.0
     move "eyes" x:-1
 }
-rae eyes_left {
-    flow 0.5
+rae 183 {
+    flow speed in:1.0 out:1.0
+    flow accel in:1.0 out:1.0
     move "eyes" z:-0.5
 }
-rae eyes_right {
-    flow 0.5
+rae 184 {
+    flow speed in:1.0 out:1.0
+    flow accel in:1.0 out:1.0
     move "eyes" z:0.5
 }
 
-rae jaw {
-    flow 0.5
+rae 185 {
+    flow speed in:1.0 out:1.0
+    flow accel in:1.0 out:1.0
     move "mouth" x:-2
 }

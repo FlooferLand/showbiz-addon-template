@@ -1,5 +1,14 @@
-# This file defines texture and model variants,
-# however this is not yet implemented depending on the Showbiz version you're using
+# This file defines texture and model variants.
+# See https://github.com/FlooferLand/showbiz/wiki/Bot-assets
+
+# Variants are mainly useful for cosmetic changes,
+# if you have several outfits of the same exact character.
+
+# The variants.default block is entirely optional.
+# The entire file is, actually.
+
+# You may add as many variants as you need
 
 [variants.default]
 texture = "reely"
+model = "reely"

@@ -1,0 +1,13 @@
+# This file defines physics.
+# See https://github.com/FlooferLand/showbiz/wiki/Bot-physics
+
+format = 1
+
+[cylinders.rae]
+dual_pressure_bit = 211
+dual_pressure_scale = 0.75
+
+[dynbones.head]
+damping = 0.05
+elasticity = 0.15
+stiffness = 0.3
